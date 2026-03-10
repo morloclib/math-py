@@ -1,0 +1,5 @@
+module test-math-py (test)
+
+import math.test (test)
+import math-py
+import root-py
