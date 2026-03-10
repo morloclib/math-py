@@ -3,6 +3,7 @@ module math-py (*)
 import math
 import root-py
 
+%inline
 source Py from "core.py"
     ( "morloc_pi" as pi
     , "morloc_e" as e
