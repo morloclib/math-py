@@ -1,4 +1,4 @@
-module test-math-py (test)
+module math-py.test (test)
 
 import math.test (test)
 import math-py
